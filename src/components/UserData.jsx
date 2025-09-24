@@ -80,7 +80,7 @@ const UserData = () => {
     };
 
     return (
-        <div className="p-4 md:p-6">
+        <div className="p-2 md:p-6">
             <h1 className="text-xl md:text-4xl font-semibold font-serif mb-5 text-center md:text-left">User Details</h1>
 
             {/* Search + Filter */}
@@ -155,7 +155,7 @@ const UserData = () => {
             </div>
 
             {/* ✅ Mobile Card View */}
-            <div className="block md:hidden space-y-3">
+            <div className="block md:hidden space-y-3 space-x-2 p-0">
                 <div className="flex items-center justify-between mb-3">
                     <div className="flex items-center gap-2">
                         <label className="text-sm font-medium text-gray-700">Sort by:</label>
@@ -200,9 +200,9 @@ const UserData = () => {
                     {/* clear sort */}
                     <button
                         onClick={() => setSortConfig({ key: null, direction: "asc" })}
-                        className="px-3 py-1 text-sm text-white bg-blue-600 rounded-2xl hover:bg-gray-400"
+                        className="px-4 py-2 text-s bg-blue-500 text-white rounded-3xl"
                     >
-                        Clear Sorting
+                        Clear
                     </button>
                 </div>
 

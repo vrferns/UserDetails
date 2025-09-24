@@ -4,12 +4,14 @@ const Pagination = ({ totalRecords, rowsPerPage, currentPage, setCurrentPage }) 
     const totalPages = Math.ceil(totalRecords / rowsPerPage);
 
     return (
-        <div className="flex flex-wrap justify-center mt-4 gap-2">
+        <div className="flex items-center space-y-4 space-x-2">
+            <div></div>
             <button
                 className="px-3 py-1 border rounded-xl disabled:opacity-50"
                 disabled={currentPage === 1}
                 onClick={() => setCurrentPage(currentPage - 1)}
-            >Prev
+            >
+                Prev
             </button>
             {[...Array(totalPages)].map((_, idx) => (
                 <button
